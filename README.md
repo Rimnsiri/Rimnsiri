@@ -12,7 +12,7 @@
 const nsiriRim = {
   name: "Nsiri Rim",
   alias: "Rimnsiri",
-  role: "Junior Full-Stack Web Developer",
+  role: "Full-Stack Web Developer",
   stack: ["PHP", "Laravel", "JavaScript", "React", "Vue.js"],
   databases: ["MySQL", "PostgreSQL"],
   currentlyOn: ["Projets web fullstack Laravel + React"],
